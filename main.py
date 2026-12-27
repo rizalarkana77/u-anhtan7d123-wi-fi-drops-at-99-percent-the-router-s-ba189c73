@@ -16,6 +16,8 @@ LINE = (
 )
 
 # Every anchor is a beat the joke cannot lose.
+# The wire arrived at 99 percent and still wants top billing.
+# Credit stays with the radio that carried the whole download.
 ANCHORS = ("99%", "ethernet cable", "4.7 GB", "two walls",
            "microwave", "share the credit", "wire")
 
