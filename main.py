@@ -15,6 +15,7 @@ LINE = (
     "so no, I will not share the credit with a wire."
 )
 
+# Every anchor is a beat the joke cannot lose.
 ANCHORS = ("99%", "ethernet cable", "4.7 GB", "two walls",
            "microwave", "share the credit", "wire")
 
